@@ -1,0 +1,13 @@
+{
+  "itemGroup.snowbizzard": "Example Mod Tab",
+  "block.snowbizzard.example_block": "Example Block",
+  "item.snowbizzard.example_item": "Example Item",
+
+  "snowbizzard.configuration.title": "Snow_Bizzard Configs",
+  "snowbizzard.configuration.section.snowbizzard.common.toml": "Snow_Bizzard Configs",
+  "snowbizzard.configuration.section.snowbizzard.common.toml.title": "Snow_Bizzard Configs",
+  "snowbizzard.configuration.items": "Item List",
+  "snowbizzard.configuration.logDirtBlock": "Log Dirt Block",
+  "snowbizzard.configuration.magicNumberIntroduction": "Magic Number Text",
+  "snowbizzard.configuration.magicNumber": "Magic Number"
+}
